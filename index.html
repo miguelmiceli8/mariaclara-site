@@ -1,0 +1,230 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria Clara Leite | Professora, Doutora e Consultora</title>
+  <meta name="description" content="Landing page oficial de Maria Clara Leite: mentoria, pareceres técnicos, consultoria estratégica e palestras com excelência acadêmica e atendimento personalizado.">
+  <meta property="og:title" content="Maria Clara Leite | Onde o conhecimento encontra a estratégia">
+  <meta property="og:description" content="Professora, Doutora e Consultora com atuação em liderança, gestão de pessoas, pesquisa acadêmica e assessoria estratégica.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/mariaclara1.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
+  <link rel="apple-touch-icon" href="images/favicon-32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            mc: {
+              deep: '#1D3C51',
+              ocean: '#429BBA',
+              mist: '#8CC4CF',
+              slate: '#4E6D7A',
+              teal: '#55A3A6',
+              soft: '#F3F8FA'
+            }
+          },
+          fontFamily: {
+            display: ['Cormorant Garamond', 'serif'],
+            body: ['Manrope', 'sans-serif']
+          },
+          boxShadow: {
+            premium: '0 24px 50px -24px rgba(29,60,81,.35)'
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-body bg-white text-mc-deep antialiased">
+  <div class="site-bg" aria-hidden="true"></div>
+
+  <header id="site-header" class="fixed inset-x-0 top-0 z-50 transition-all duration-500">
+    <div class="mx-auto max-w-7xl px-5">
+      <div class="mt-4 flex items-center justify-between rounded-full border border-transparent px-4 py-3 md:px-6" id="header-shell">
+        <a href="#hero" class="brand-logo shrink-0" aria-label="Início">
+          <img src="images/logo-mc.png" alt="Maria Clara Leite">
+        </a>
+
+        <nav class="hidden items-center gap-8 text-sm font-semibold md:flex">
+          <a href="#sobre" class="nav-link">Sobre</a>
+          <a href="#atuacao" class="nav-link">Atuação</a>
+          <a href="#servicos" class="nav-link">Serviços</a>
+          <a href="#diferenciais" class="nav-link">Diferenciais</a>
+          <a href="#contato" class="nav-link">Contato</a>
+        </nav>
+
+        <div class="hidden md:block">
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=leitemktresearch@gmail.com&su=Contato%20pelo%20site%20Maria%20Clara%20Leite&body=Ol%C3%A1%2C%20gostaria%20de%20entrar%20em%20contato." target="_blank" rel="noopener" class="btn-primary">Entre em contato</a>
+        </div>
+
+        <button id="mobile-toggle" class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-full border border-mc-deep/20" aria-label="Abrir menu">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="mobile-panel md:hidden">
+        <a href="#sobre">Sobre</a>
+        <a href="#atuacao">Atuação</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section relative overflow-hidden pt-24 pb-20 md:pt-32">
+      <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[1fr_1fr]">
+        <div class="hero-copy space-y-8 reveal">
+          <span class="hero-badge inline-flex rounded-full bg-mc-deep px-4 py-2 text-xs tracking-[.16em] text-white uppercase">Professora • Doutora • Consultora</span>
+          <h1 class="font-display font-bold text-4xl leading-tight text-mc-deep sm:text-5xl lg:text-6xl">Onde o conhecimento encontra a estratégia</h1>
+          <p class="max-w-xl text-lg text-mc-slate">Mentorias, pareceres técnicos, consultorias e palestras conduzidas com excelência acadêmica, visão estratégica e atendimento personalizado.</p>
+
+          <div class="hero-actions">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=leitemktresearch@gmail.com&su=Contato%20pelo%20site%20Maria%20Clara%20Leite&body=Ol%C3%A1%2C%20gostaria%20de%20entrar%20em%20contato." target="_blank" rel="noopener" class="btn-primary">Entrar em contato</a>
+            <a href="#servicos" class="btn-secondary">Conhecer serviços</a>
+          </div>
+        </div>
+
+        <div class="hero-photo-col reveal">
+          <div class="hero-media-frame">
+            <img src="images/mariaclara1.jpg" alt="Professora e consultora Maria Clara Leite" class="hero-media">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="py-24 md:py-32">
+      <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[.95fr_1.05fr]">
+        <div class="sobre-copy reveal">
+          <h2 class="section-title">Uma trajetória construída entre pesquisa, liderança e desenvolvimento humano</h2>
+          <p class="sobre-subtitle">Excelência acadêmica aplicada à estratégia, ao desenvolvimento humano e à tomada de decisão.</p>
+          <p class="lead text-mc-deep">Sou professora universitária e doutora, com pós-doutorado em Administração e mestrado em Engenharia e Desenvolvimento Sustentável. Atuo como pesquisadora e revisora científica, conectando <strong>profundidade acadêmica</strong> com prática em gestão e capacitação de pessoas.</p>
+          <p class="text-mc-deep/90">Minha experiência com equipes de vendas fortaleceu minha atuação em <strong>liderança, negociação</strong> e desenvolvimento de equipes de alta performance.</p>
+          <blockquote class="quote">"Cada orientação nasce da escuta, da estratégia e do compromisso com resultados consistentes."</blockquote>
+        </div>
+
+        <div class="grid gap-5 reveal">
+          <article class="about-card"><h3>Pesquisadora e revisora científica</h3><p>Atuação em periódicos e eventos de destaque na Administração.</p></article>
+          <article class="about-card"><h3>Experiência em gestão de pessoas</h3><p>Processos estruturados para desenvolvimento de equipes e lideranças.</p></article>
+          <article class="about-card"><h3>Mentorias e consultorias personalizadas</h3><p>Atendimento direto, próximo e sem intermediários.</p></article>
+          <article class="about-card"><h3>Formação acadêmica sólida</h3><p>Doutorado, pós-doutorado e mestrado conectados à prática profissional.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="atuacao" class="py-24 md:py-32 bg-mc-soft/70">
+      <div class="mx-auto max-w-7xl px-5">
+        <h2 class="section-title reveal text-center">Eixos de atuação</h2>
+        <div class="mt-12 grid gap-6 md:grid-cols-2">
+          <article class="axis-card reveal"><h3>Liderança, Pessoas e Negócios</h3><p>Atuação em liderança, gestão de pessoas e desempenho organizacional.</p></article>
+          <article class="axis-card reveal"><h3>Assessoria Estratégica para Concursos Públicos</h3><p>Recursos administrativos, pareceres técnicos e suporte estratégico para candidatos.</p></article>
+          <article class="axis-card reveal"><h3>Pesquisa, Ensino e Formação Acadêmica</h3><p>Docência, metodologia científica e suporte técnico para produção de conhecimento.</p></article>
+          <article class="axis-card reveal"><h3>Sustentabilidade e Gestão Organizacional</h3><p>Projetos com integração entre gestão, eficiência e responsabilidade socioambiental.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="py-20 md:py-28">
+      <div class="mx-auto max-w-7xl px-5">
+        <h2 class="section-title reveal">Serviços com profundidade técnica e visão estratégica</h2>
+
+        <div class="mt-12 grid gap-6 lg:grid-cols-2">
+          <article class="service-card reveal">
+            <h3>Pareceres Técnicos</h3>
+            <p>Fundamentação robusta para textos técnicos, provas, normas e situações complexas.</p>
+            <p class="chips">Aplicações: recursos para concursos públicos, análises institucionais, pareceres administrativos.</p>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=leitemktresearch@gmail.com&su=Solicita%C3%A7%C3%A3o%20de%20orienta%C3%A7%C3%A3o&body=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener">Solicitar orientação</a>
+          </article>
+
+          <article class="service-card reveal">
+            <h3>Palestras e Cursos</h3>
+            <p>Conteúdos para universidades, empresas e eventos com foco em aplicabilidade e impacto.</p>
+            <p class="chips">Aplicações: palestras corporativas, workshops, formação executiva.</p>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=leitemktresearch@gmail.com&su=Solicita%C3%A7%C3%A3o%20de%20palestra&body=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20palestra." target="_blank" rel="noopener">Agendar palestra</a>
+          </article>
+
+          <article class="service-card reveal">
+            <h3>Consultoria</h3>
+            <p>Suporte para decisões estratégicas com foco em pessoas, resultados e sustentabilidade.</p>
+            <p class="chips">Aplicações: gestão de pessoas, consultoria estratégica, desenvolvimento de lideranças.</p>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=leitemktresearch@gmail.com&su=Solicita%C3%A7%C3%A3o%20de%20consultoria&body=Ol%C3%A1%2C%20gostaria%20de%20iniciar%20uma%20consultoria." target="_blank" rel="noopener">Iniciar consultoria</a>
+          </article>
+
+          <article class="service-card reveal">
+            <h3>Orientação Acadêmica</h3>
+            <p>Acompanhamento de projetos acadêmicos com método, clareza e excelência técnica.</p>
+            <p class="chips">Aplicações: TCC, artigos científicos, preparação de papers.</p>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=leitemktresearch@gmail.com&su=Solicita%C3%A7%C3%A3o%20de%20orienta%C3%A7%C3%A3o%20acad%C3%AAmica&body=Ol%C3%A1%2C%20gostaria%20de%20receber%20uma%20orienta%C3%A7%C3%A3o%20acad%C3%AAmica." target="_blank" rel="noopener">Receber orientação</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="diferenciais" class="py-24 md:py-32 bg-mc-deep text-white">
+      <div class="mx-auto max-w-7xl px-5">
+        <h2 class="section-title reveal text-white">Diferenciais</h2>
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          <article class="diff-card reveal"><h3>Atendimento direto</h3><p>Contato realizado diretamente com Maria Clara.</p></article>
+          <article class="diff-card reveal"><h3>Base acadêmica e prática</h3><p>Decisões com rigor científico e visão de mercado.</p></article>
+          <article class="diff-card reveal"><h3>Personalização real</h3><p>Estratégias ajustadas ao contexto e objetivo de cada cliente.</p></article>
+          <article class="diff-card reveal"><h3>Visão estratégica</h3><p>Ações com clareza, direcionamento e consistência.</p></article>
+          <article class="diff-card reveal"><h3>Segurança no processo</h3><p>Condução ética, transparente e orientada a resultados.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28">
+      <div class="mx-auto max-w-5xl px-5 text-center reveal">
+        <p class="font-display text-4xl leading-tight text-mc-deep md:text-5xl">Em certos momentos da vida, todos precisamos de uma mão amiga.</p>
+        <p class="mt-8 text-lg text-mc-slate">Seja em uma etapa decisiva de concurso, em um desafio profissional ou na preparação de uma produção acadêmica relevante, ter apoio técnico, humano e estratégico transforma o caminho. Minha atuação é ser esse braço direito com escuta ativa, direcionamento e excelência.</p>
+      </div>
+    </section>
+
+    <section id="contato" class="contato-section py-24 md:py-32">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="cta-panel reveal">
+          <h2 class="font-display text-4xl text-mc-deep md:text-5xl">Vamos conversar sobre como posso ajudar você?</h2>
+          <p class="mt-4 text-lg text-mc-slate">Atendimento próximo, estratégico e personalizado.</p>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=leitemktresearch@gmail.com&su=Contato%20pelo%20site%20Maria%20Clara%20Leite&body=Ol%C3%A1%2C%20gostaria%20de%20entrar%20em%20contato." target="_blank" rel="noopener" class="btn-primary mt-8 inline-flex">Entrar em contato</a>
+
+          <div class="mt-8 flex flex-wrap justify-center gap-4 text-sm text-mc-slate">
+            <a href="https://www.instagram.com/profamariaclaraleite?igsh=MTRhdnBxOXdmeXVmYw%3D%3D&utm_source=chatgpt.com" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.linkedin.com/in/mariaclaraleite/?utm_source=chatgpt.com" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.youtube.com/@dramarialeite" target="_blank" rel="noopener">YouTube</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-premium border-t border-mc-deep/10 py-10">
+    <div class="mx-auto flex max-w-7xl flex-col gap-6 px-5 md:flex-row md:items-center md:justify-between">
+      <div class="flex items-center gap-3">
+        <img src="images/logo-mc.png" alt="Símbolo Maria Clara Leite" class="footer-logo h-10 w-auto object-contain object-center shrink-0">
+        <p class="text-sm">Maria Clara Leite<br><span class="text-mc-slate">Professora • Doutora • Consultora</span></p>
+      </div>
+
+      <nav class="flex gap-4 text-sm text-mc-slate">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#atuacao">Atuação</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <p class="text-xs text-mc-slate">© <span id="year"></span> Maria Clara Leite. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
